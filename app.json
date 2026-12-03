@@ -1,0 +1,62 @@
+{
+  "expo": {
+    "name": "Captura de Vídeo",
+    "slug": "video-capture",
+    "version": "1.0.0",
+    "description": "Grave, visualize, salve e compartilhe vídeos do seu dispositivo.",
+    "platforms": [
+      "android",
+      "ios"
+    ],
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Permitir que o Captura de Vídeo acesse a câmera.",
+          "microphonePermission": "Permitir que o Captura de Vídeo grave áudio.",
+          "recordAudioAndroid": true
+        }
+      ],
+      [
+        "expo-media-library",
+        {
+          "photosPermission": "Permitir que o Captura de Vídeo acesse sua biblioteca de mídia.",
+          "savePhotosPermission": "Permitir que o Captura de Vídeo salve vídeos na sua biblioteca.",
+          "granularPermissions": [
+            "video"
+          ]
+        }
+      ],
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#10182b",
+          "image": "./assets/splash.png",
+          "imageWidth": 260,
+          "resizeMode": "contain"
+        }
+      ]
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#10182b"
+      },
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.RECORD_AUDIO",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.READ_MEDIA_VISUAL_USER_SELECTED",
+        "android.permission.READ_MEDIA_VIDEO"
+      ],
+      "package": "com.joaomjbraga.videocapture"
+    }
+  }
+}
